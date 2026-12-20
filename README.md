@@ -10,7 +10,7 @@ Completed on Forage, December 2026.
 
 **Live dashboard:** [Deloitte Dashboard on Tableau Public](https://public.tableau.com/app/profile/siddhi.more6939/viz/DeloitteDashboard_17977787155900/Dashboard1)
 
-![Dashboard screenshot](dashboard.png)
+![Dashboard screenshot](Dashboard.png)
 
 ## Task 2: Pay equality classification (Excel)
 - Added an "Equality class" column: Fair (within ±10), Unfair (beyond ±10), Highly Discriminative (beyond ±20)
